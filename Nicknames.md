@@ -1,4 +1,4 @@
-Here is a list of nicknames for various items that bot is aware of for the `vendors` command.
+Here is a list of nicknames for various items that bot is aware of.
 
 | Item      | Nickname        
 | ------------- |:-------------|
